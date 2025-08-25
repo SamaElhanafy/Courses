@@ -1,0 +1,89 @@
+body {
+    background-color: rgb(195, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    width: 80%;
+    max-width: 800px;
+    text-align: center;
+    margin: 70px auto 40px auto;
+}
+
+h1 {
+    color: rgb(149, 14, 41);
+}
+
+.p1 {
+    padding: 10px;
+    color: black;
+    line-height: 1.6;
+}
+
+.parent {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.course-card {
+    border: 2px solid rgb(79, 34, 34);
+    background-color: rgb(231, 228, 228);
+    width: 290px;
+    padding: 20px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.course-card:hover {
+    background-color: rgb(195, 199, 216);
+    transform: scale(1.02);
+}
+
+.h3 {
+    color: rgb(149, 14, 41);
+    margin-bottom: 15px;
+}
+
+.h3:hover {
+    color: black;
+}
+
+.a1 {
+    color: rgb(2, 2, 206);
+    display: inline-block;
+    margin: 15px 0;
+    /* text-decoration: none; */
+    /* font-weight: bold; */
+}
+
+.a1:hover {
+    color: black;
+}
+
+.btn {
+    border-radius: 20px;
+    color: antiquewhite;
+    background-color: rgb(174, 15, 47);
+    width: 200px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: rgb(4, 4, 133);
+    border: 2px none white;
+}
+
+@media (max-width: 900px) {
+    .parent {
+        flex-direction: column;
+        align-items: center;
+    }
+}
